@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event</title>
+    <style>
+    #footballArea {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        background-image: url("/img/vector-green-soccer-field-football-field-gridiron_1284-41290 (1).avif");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: 100% 100%;
+        overflow: hidden;
+    }
+
+    #ball {
+        position: absolute;
+        width: 100px;
+        height: 80px;
+        top: 425px;
+        left: 870px;
+        transition: all 0.5s ease-out;
+    }
+
+    .tooltip-btn {
+        padding: 10px;
+        font-size: 18px;
+        border: 1px solid grey;
+        border-radius: 5px;
+    }
+
+    .tooltip-box {
+        position: fixed;
+        display: none;
+        background-color: plum;
+        color: white;
+        padding: 10px;
+        border-radius: 5px;
+    }
+
+</style>
+</head>
+<body>
+    <div class="ex6" style="width: 400px; height: 100px; background-color: beige;">
+        <h2>Ex6</h2>
+        <button class="tooltip-btn">Button 1</button>
+        <button class="tooltip-btn"style="position: relative; bottom: 20px;">Button 2</button>
+    </div>
+    <div id="tooltip" class="tooltip-box"></div> 
+    <h2>Ex1</h2>
+    <div class="ex1" style="width: fit-content; padding: 10px; background-color: beige;">
+        <label for="name">Enter your name (name can't contain digits):</label><br>
+        <input type="text" id="name">
+    </div>
+    <h2>Ex2</h2>
+    <div class="ex2" style="width: fit-content; padding: 10px; background-color: beige;">
+        <button id="open">Open modal</button>
+        <div id="modalWindow" style="width: 400px; height: 200px; background-color: cadetblue; justify-content: center; align-items: center; flex-direction: column; display: none;">
+            <h3>Hello from modal Window!</h3>
+            <button id="close" style="width: 60%;">Close</button>
+        </div>
+    </div>
+    <h2>Ex3</h2>
+    <div id="footballArea">
+        <img id="ball" src="/img/sport-ball-football-free-png.webp" alt="ball">
+    </div>
+    <h2>Ex4</h2>
+    <div class="ex4" style="width: fit-content; padding: 20px; background-color: beige; display: flex; border-radius: 20px; gap: 15px; align-items: center;">
+        <div id="red" style="width: 100px; height: 100px; border-radius: 50%; background-color: red;"></div>
+        <div id="yellow" style="width: 100px; height: 100px; border-radius: 50%; background-color: grey;"></div>
+        <div id="green" style="width: 100px; height: 100px; border-radius: 50%; background-color: grey;"></div>
+        <button id="nextBtn">Next</button>
+    </div>
+    <h2>Ex5</h2>
+    <div class="ex5" style="width: fit-content; padding: 10px; background-color: beige;">
+        <ol id="bookList">
+            <li>"JavaScript for Kids: A Playful Introduction to Programming" by Nick Morgan</li>
+            <li>"Eloquent JavaScript: A Modern Introduction to Programming" by Marijn Haverbeke</li>
+            <li>"JavaScript: The Good Parts" by Douglas Crockford</li>
+            <li>"Programming JavaScript Applications: Robust Web Architecture with Node, HTML5, and Moderns JS Libraries" by Eric Elliott</li>
+            <li>"Effective JavaScript: 68 Specific Ways to Harness the Power of JavaScript" by David Herman</li>
+            <li>"JavaScript: The Definitive Guide" by David Flanagan</li>
+            <li>"You Don't Know JS" by Kyle Simpson</li>
+        </ol>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
